@@ -182,7 +182,7 @@
 	},
 	{
 		"name": "Air Port x 10",
-		"cost": 10900,
+		"cost": 10830,
 		"requiredTech": "Flight",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Air Port x 10] [in this city] <hidden from users>","Instantly provides [10] [Aeroplane Defence and Healing Modifier]",
                         "+10 HP Healing and +60% Strength vs cities for Air units","[+60]% Strength <for [Air] units> <for [9999] turns> <hidden from users>","[+10] HP when healing <for [Air] units> <for [9999] turns> <hidden from users>"]
@@ -211,7 +211,7 @@
 	},
 	{
 		"name": "Capitalism x 10",
-		"cost": 5350,
+		"cost": 5310,
 		"requiredBuilding": "Bank",
 		"requiredTech": "Economics",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Capitalism x 10] [in this city] <hidden from users>","Instantly provides [10] [Cost Reduce Modifier]",

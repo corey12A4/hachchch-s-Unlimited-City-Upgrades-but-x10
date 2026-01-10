@@ -32,27 +32,30 @@
                 "column": 4
             },
             {
-                "name": "Free Market",
-                "uniques": ["[Gold] cost of purchasing [Trade Association] buildings [-25]%",
-                "[Gold] cost of purchasing [Capitalism] buildings [-25]%"],
-                "[Gold] cost of purchasing [Trade Association x 10] buildings [-25]%",
-                "[Gold] cost of purchasing [Capitalism x 10] buildings [-25]%"],
-                "requires": ["Capital Accumulation"],
-                "row": 2,
-                "column": 2
-            },
-            {
-                "name": "Adhocracy",
-                "uniques": [
-                    "[Gold] cost of purchasing [Combat Mastery] buildings [-25]% <when at war>",
-                        "[Gold] cost of purchasing [Counterattack Mastery] buildings [-25]% <when at war>",
-                        "[Gold] cost of purchasing [Combat Mastery x 10] buildings [-25]% <when at war>",
-                        "[Gold] cost of purchasing [Counterattack Mastery x 10] buildings [-25]% <when at war>"
-                ],
-                "requires": ["Opportunism"],
-                "row": 2,
-                "column": 4
-            },
+    "name": "Free Market",
+    "uniques": [
+        "[Gold] cost of purchasing [Trade Association] buildings [-25]%",
+        "[Gold] cost of purchasing [Capitalism] buildings [-25]%",
+        "[Gold] cost of purchasing [Trade Association x 10] buildings [-25]%",
+        "[Gold] cost of purchasing [Capitalism x 10] buildings [-25]%"
+    ],
+    "requires": ["Capital Accumulation"],
+    "row": 2,
+    "column": 2
+},
+{
+    "name": "Adhocracy",
+    "uniques": [
+        "[Gold] cost of purchasing [Combat Mastery] buildings [-25]% <when at war>",
+        "[Gold] cost of purchasing [Counterattack Mastery] buildings [-25]% <when at war>",
+        "[Gold] cost of purchasing [Combat Mastery x 10] buildings [-25]% <when at war>",
+        "[Gold] cost of purchasing [Counterattack Mastery x 10] buildings [-25]% <when at war>"
+    ],
+    "requires": ["Opportunism"],
+    "row": 2,
+    "column": 4
+},
+
             {
                 "name": "Economic Domination",
                 "uniques": ["100% increase in gold boost gained from the next Trade Association purchase"],

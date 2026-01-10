@@ -25,7 +25,8 @@
         },
 	 {
                 "name": "Irrigations x 10",
-		"cost": 5625,
+		"cost": 750,
+		"[Gold] cost of purchasing items in cities [2400]",
                 "requiredBuilding": "Granary",
 		"requiredTech": "Calendar",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Irrigations] [in this city] <hidden from users>","Instantly provides [30] [City Food Modifier]",
@@ -108,7 +109,7 @@
 		"cost": 120,
                 "requiredBuilding": "Market",
 		"requiredTech": "Guilds",
-		"uniques": ["Can be purchased for [2400] [gold] [in all cities]", "Cannot be purchased","Can be continually purchased","Unbuildable <hidden from users>","Remove [Trade Association x 10] [in this city] <hidden from users>","Instantly provides [30] [City Gold Modifier] <before adopting [Economic Domination]>","Instantly provides [60] [City Gold Modifier] <after adopting [Economic Domination]>",
+		"uniques": ["Can be continually purchased","Unbuildable <hidden from users>","Remove [Trade Association x 10] [in this city] <hidden from users>","Instantly provides [30] [City Gold Modifier] <before adopting [Economic Domination]>","Instantly provides [60] [City Gold Modifier] <after adopting [Economic Domination]>",
                         "+30% City Gold Yield","[+30]% [Gold] [in this city] <for [9999] turns> <hidden from users> <before adopting [Economic Domination]>","[+60]% [Gold] [in this city] <for [9999] turns> <hidden from users> <after adopting [Economic Domination]>"]
 	},
 	{

@@ -25,7 +25,7 @@
         },
 	 {
                 "name": "Irrigations x 10",
-		"cost": 750,
+		"cost": 1334,
                 "requiredBuilding": "Granary",
 		"requiredTech": "Calendar",
 		"uniques": ["Cannot be purchased","May buy [Irrigations x 10] building for [2400] [gold] [in all cities]","Can be continually purchased","Unbuildable","Remove [Irrigations] [in this city] <hidden from users>","Instantly provides [30] [City Food Modifier]",

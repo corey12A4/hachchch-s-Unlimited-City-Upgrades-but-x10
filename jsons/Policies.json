@@ -35,8 +35,9 @@
                 "name": "Free Market",
                 "uniques": ["[Gold] cost of purchasing [Trade Association] buildings [-25]%",
                 "[Gold] cost of purchasing [Capitalism] buildings [-25]%"],
-                "requires": ["Capital Accumulation","[Gold] cost of purchasing [Trade Association x 10] buildings [-25]%",
+                "[Gold] cost of purchasing [Trade Association x 10] buildings [-25]%",
                 "[Gold] cost of purchasing [Capitalism x 10] buildings [-25]%"],
+                "requires": ["Capital Accumulation"],
                 "row": 2,
                 "column": 2
             },

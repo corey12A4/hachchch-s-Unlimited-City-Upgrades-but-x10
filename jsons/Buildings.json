@@ -41,7 +41,7 @@
 	},
 	{
 		"name": "Masterpieces x 10",
-		"cost": 2150,
+		"cost": 2160,
                 "requiredBuilding": "Monument",
 		"requiredTech": "Drama and Poetry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Masterpieces x 10] [in this city] <hidden from users>","Instantly provides [30] [City Culture Modifier]",
@@ -57,7 +57,7 @@
 	},
 	{
 		"name": "Manufacture Districts x 10",
-		"cost": 2450,
+		"cost": 2500,
                 "requiredBuilding": "Workshop",
 		"requiredTech": "Metal Casting",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Manufacture Districts x 10] [in this city] <hidden from users>","Instantly provides [30] [City Production Modifier]",

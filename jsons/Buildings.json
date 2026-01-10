@@ -168,7 +168,7 @@
 	},
 	{
 		"name": "Tactics Mastery x 10",
-		"cost": 3400,
+		"cost": 3380,
 		"requiredTech": "Chivalry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Tactics Mastery x 10] [in this city] <hidden from users>","Instantly provides [20] [Mounted and Armored Strength Modifier]",
                         "+20% Strength for Mounted and Armored units","[+20]% Strength <for [Armored] units> <for [9999] turns> <hidden from users>","[+20]% Strength <for [Mounted] units> <for [9999] turns> <hidden from users>"]
@@ -182,7 +182,7 @@
 	},
 	{
 		"name": "Air Port x 10",
-		"cost": 11350,
+		"cost": 11050,
 		"requiredTech": "Flight",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Air Port x 10] [in this city] <hidden from users>","Instantly provides [10] [Aeroplane Defence and Healing Modifier]",
                         "+10 HP Healing and +60% Strength vs cities for Air units","[+60]% Strength <for [Air] units> <for [9999] turns> <hidden from users>","[+10] HP when healing <for [Air] units> <for [9999] turns> <hidden from users>"]

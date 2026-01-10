@@ -25,7 +25,7 @@
         },
 	{
     "name": "Irrigations x 10",
-    "cost": 750,
+
     "purchaseCost": 2400,
     "requiredBuilding": "Granary",
     "requiredTech": "Calendar",

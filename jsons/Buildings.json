@@ -105,7 +105,7 @@
 	},
 	{
 		"name": "Trade Association x 10",
-		"cost": 2650,
+		"cost": 2600,
                 "requiredBuilding": "Market",
 		"requiredTech": "Guilds",
 		"uniques": ["Can be continually purchased","Unbuildable <hidden from users>","Remove [Trade Association x 10] [in this city] <hidden from users>","Instantly provides [30] [City Gold Modifier] <before adopting [Economic Domination]>","Instantly provides [60] [City Gold Modifier] <after adopting [Economic Domination]>",
@@ -168,7 +168,7 @@
 	},
 	{
 		"name": "Tactics Mastery x 10",
-		"cost": 33000,
+		"cost": 3350,
 		"requiredTech": "Chivalry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Tactics Mastery x 10] [in this city] <hidden from users>","Instantly provides [20] [Mounted and Armored Strength Modifier]",
                         "+20% Strength for Mounted and Armored units","[+20]% Strength <for [Armored] units> <for [9999] turns> <hidden from users>","[+20]% Strength <for [Mounted] units> <for [9999] turns> <hidden from users>"]
@@ -182,7 +182,7 @@
 	},
 	{
 		"name": "Air Port x 10",
-		"cost": 10100,
+		"cost": 11500,
 		"requiredTech": "Flight",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Air Port x 10] [in this city] <hidden from users>","Instantly provides [10] [Aeroplane Defence and Healing Modifier]",
                         "+10 HP Healing and +60% Strength vs cities for Air units","[+60]% Strength <for [Air] units> <for [9999] turns> <hidden from users>","[+10] HP when healing <for [Air] units> <for [9999] turns> <hidden from users>"]
@@ -211,7 +211,7 @@
 	},
 	{
 		"name": "Capitalism x 10",
-		"cost": 5100,
+		"cost": 5250,
 		"requiredBuilding": "Bank",
 		"requiredTech": "Economics",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Capitalism x 10] [in this city] <hidden from users>","Instantly provides [10] [Cost Reduce Modifier]",

@@ -24,13 +24,6 @@ ResourceIcons/City Food Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/City Food Modifier x 10
-  rotate: false
-  xy: 0, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Air Port
   rotate: false
   xy: 200, 0
@@ -46,13 +39,6 @@ BuildingIcons/Air Port x 10
   offset: 0, 0
   index: -1
 ResourceIcons/Aeroplane Defence and Healing Modifier
-  rotate: false
-  xy: 200, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/Aeroplane Defence and Healing Modifier x 10
   rotate: false
   xy: 200, 0
   size: 200, 200
@@ -80,13 +66,6 @@ ResourceIcons/City Production Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1'
-ResourceIcons/City Production Modifier x 10
-  rotate: false
-  xy: 400, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Wall Reinforcement
   rotate: false
   xy: 600, 0
@@ -108,13 +87,6 @@ ResourceIcons/City Defence Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/City Defence Modifier x 10
-  rotate: false
-  xy: 600, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Counterattack Mastery
   rotate: false
   xy: 800, 0
@@ -130,13 +102,6 @@ BuildingIcons/Counterattack Mastery x 10
   offset: 0, 0
   index: -1
 ResourceIcons/Defence Strength Modifier
-  rotate: false
-  xy: 800, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/Defence Strength Modifier x 10
   rotate: false
   xy: 800, 0
   size: 200, 200
@@ -178,13 +143,6 @@ ResourceIcons/Cost Reduce Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/Cost Reduce Modifier x 10
-  rotate: false
-  xy: 1200, 0
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Small Shrine
   rotate: false
   xy: 0, 200
@@ -200,13 +158,6 @@ BuildingIcons/Small Shrine x 10
   offset: 0, 0
   index: -1
 ResourceIcons/City Faith Modifier
-  rotate: false
-  xy: 0, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/City Faith Modifier x 10
   rotate: false
   xy: 0, 200
   size: 200, 200
@@ -234,13 +185,6 @@ ResourceIcons/Missile Age Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/Missile Age Modifier x 10
-  rotate: false
-  xy: 200, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Masterpieces
   rotate: false
   xy: 400, 200
@@ -256,13 +200,6 @@ BuildingIcons/Masterpieces x 10
   offset: 0, 0
   index: -1
 ResourceIcons/City Culture Modifier
-  rotate: false
-  xy: 400, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/City Culture Modifier x 10
   rotate: false
   xy: 400, 200
   size: 200, 200
@@ -290,13 +227,6 @@ ResourceIcons/Mounted and Armored Strength Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/Mounted and Armored Strength Modifier x 10
-  rotate: false
-  xy: 600, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Combat Mastery
   rotate: false
   xy: 800, 200
@@ -312,13 +242,6 @@ BuildingIcons/Combat Mastery x 10
   offset: 0, 0
   index: -1
 ResourceIcons/Attack Strength Modifier
-  rotate: false
-  xy: 800, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/Attack Strength Modifier x 10
   rotate: false
   xy: 800, 200
   size: 200, 200
@@ -346,13 +269,6 @@ ResourceIcons/City Gold Modifier
   orig: 200, 200
   offset: 0, 0
   index: -1
-ResourceIcons/City Gold Modifier x 10
-  rotate: false
-  xy: 1000, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 BuildingIcons/Siege Mastery
   rotate: false
   xy: 1200, 200
@@ -368,13 +284,6 @@ BuildingIcons/Siege Mastery x 10
   offset: 0, 0
   index: -1
 ResourceIcons/Siege Strength Modifier
-  rotate: false
-  xy: 1200, 200
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-ResourceIcons/Siege Strength Modifier x 10
   rotate: false
   xy: 1200, 200
   size: 200, 200

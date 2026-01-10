@@ -65,7 +65,7 @@ ResourceIcons/City Production Modifier
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
-  index: -1'
+  index: -1
 BuildingIcons/Wall Reinforcement
   rotate: false
   xy: 600, 0

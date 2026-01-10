@@ -10,6 +10,11 @@
                 "uniques": ["Stockpiled","Cannot be traded","Not shown on world screen"],
         },
         {
+                "name": "City Food Modifier x 10",
+                "resourceType": "Strategic",
+                "uniques": ["Stockpiled","Cannot be traded","Not shown on world screen"],
+        },
+        {
                 "name": "City Culture Modifier",
                 "resourceType": "Strategic",
                 "uniques": ["Stockpiled","Cannot be traded","Not shown on world screen"],

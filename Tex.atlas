@@ -38,7 +38,21 @@ BuildingIcons/Air Port
   orig: 200, 200
   offset: 0, 0
   index: -1
+BuildingIcons/Air Port x 10
+  rotate: false
+  xy: 200, 0
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 ResourceIcons/Aeroplane Defence and Healing Modifier
+  rotate: false
+  xy: 200, 0
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/Aeroplane Defence and Healing Modifier x 10
   rotate: false
   xy: 200, 0
   size: 200, 200
@@ -136,6 +150,13 @@ BuildingIcons/Investment
   orig: 200, 200
   offset: 0, 0
   index: -1
+BuildingIcons/Investment x 10
+  rotate: false
+  xy: 1000, 0
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 BuildingIcons/Capitalism
   rotate: false
   xy: 1200, 0
@@ -171,7 +192,21 @@ BuildingIcons/Small Shrine
   orig: 200, 200
   offset: 0, 0
   index: -1
+BuildingIcons/Small Shrine x 10
+  rotate: false
+  xy: 0, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 ResourceIcons/City Faith Modifier
+  rotate: false
+  xy: 0, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/City Faith Modifier x 10
   rotate: false
   xy: 0, 200
   size: 200, 200
@@ -185,7 +220,21 @@ BuildingIcons/Missile Silo
   orig: 200, 200
   offset: 0, 0
   index: -1
+BuildingIcons/Missile Silo 10
+  rotate: false
+  xy: 200, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 ResourceIcons/Missile Age Modifier
+  rotate: false
+  xy: 200, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/Missile Age Modifier x 10
   rotate: false
   xy: 200, 200
   size: 200, 200
@@ -227,7 +276,21 @@ BuildingIcons/Tactics Mastery
   orig: 200, 200
   offset: 0, 0
   index: -1
+BuildingIcons/Tactics Mastery x 10
+  rotate: false
+  xy: 600, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 ResourceIcons/Mounted and Armored Strength Modifier
+  rotate: false
+  xy: 600, 200
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ResourceIcons/Mounted and Armored Strength Modifier x 10
   rotate: false
   xy: 600, 200
   size: 200, 200

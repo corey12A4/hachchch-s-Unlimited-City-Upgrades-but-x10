@@ -25,10 +25,10 @@
         },
 	 {
                 "name": "Irrigations x 10",
-		"cost": 1334,
+		"cost": 1565,
                 "requiredBuilding": "Granary",
 		"requiredTech": "Calendar",
-		"uniques": ["Can be continually purchased","Unbuildable","Remove [Irrigations] [in this city] <hidden from users>","Instantly provides [30] [City Food Modifier]",
+		"uniques": ["Can be continually purchased","Unbuildable","Remove [Irrigations x 10] [in this city] <hidden from users>","Instantly provides [30] [City Food Modifier]",
                         "+30% City Food Yield","[+30]% [Food] [in this city] <for [9999] turns> <hidden from users>"]
         },
 	{

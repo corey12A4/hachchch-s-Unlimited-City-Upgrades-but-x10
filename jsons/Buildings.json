@@ -153,7 +153,7 @@
 	},
 	{
 		"name": "Combat Mastery x 10",
-		"cost": 1600,
+		"cost": 750,
                 "requiredBuilding": "Barracks",
 		"requiredTech": "Bronze Working",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Combat Mastery x 10] [in this city] <hidden from users>","Instantly provides [10] [Attack Strength Modifier]",

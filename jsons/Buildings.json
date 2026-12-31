@@ -9,7 +9,7 @@
         },
 	        {
                 "name": "Wall Reinforcement x 10",
-		"cost": 1600,
+		"cost": 750,
                 "requiredBuilding": "Walls",
 		"requiredTech": "Masonry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Wall Reinforcement x 10] [in this city] <hidden from users>","Instantly provides [30] [City Defence Modifier]",
@@ -25,7 +25,7 @@
         },
 	 {
                 "name": "Irrigations x 10",
-		"cost": 1600,
+		"cost": 750,
                 "requiredBuilding": "Granary",
 		"requiredTech": "Calendar",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Irrigations x 10] [in this city] <hidden from users>","Instantly provides [30] [City Food Modifier]",
@@ -41,7 +41,7 @@
 	},
 	{
 		"name": "Masterpieces x 10",
-		"cost": 2160,
+		"cost": 1000,
                 "requiredBuilding": "Monument",
 		"requiredTech": "Drama and Poetry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Masterpieces x 10] [in this city] <hidden from users>","Instantly provides [30] [City Culture Modifier]",
@@ -57,7 +57,7 @@
 	},
 	{
 		"name": "Manufacture Districts x 10",
-		"cost": 2550,
+		"cost": 1200,
                 "requiredBuilding": "Workshop",
 		"requiredTech": "Metal Casting",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Manufacture Districts x 10] [in this city] <hidden from users>","Instantly provides [30] [City Production Modifier]",
@@ -73,7 +73,7 @@
 	},
 	{
 		"name": "Investment x 10",
-		"cost": 60000,
+		"cost": 300,
                 "requiredBuilding": "Factory",
 		"requiredTech": "Industrialization",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Investment x 10] [in this city] <hidden from users>","Instantly provides [10] [City Production Modifier]","Instantly consumes [100] [City Production Modifier] <after [10] turns>",
@@ -89,7 +89,7 @@
 	},
 	{
 		"name": "Small Shrine x 10",
-		"cost": 1300,
+		"cost": 600,
                 "requiredBuilding": "Shrine",
 		"requiredTech": "Archery",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Small Shrine x 10] [in this city] <hidden from users>","Instantly provides [30] [City Faith Modifier]",
@@ -105,7 +105,7 @@
 	},
 	{
 		"name": "Trade Association x 10",
-		"cost": 2550,
+		"cost": 120,
                 "requiredBuilding": "Market",
 		"requiredTech": "Guilds",
 		"uniques": ["Can be continually purchased","Unbuildable <hidden from users>","Remove [Trade Association x 10] [in this city] <hidden from users>","Instantly provides [30] [City Gold Modifier] <before adopting [Economic Domination]>","Instantly provides [60] [City Gold Modifier] <after adopting [Economic Domination]>",
@@ -121,7 +121,7 @@
 	}
 	{
 		"name": "Siege Mastery x 10",
-		"cost": 3380,
+		"cost": 160,
                 "requiredBuilding": "Barracks",
 		"requiredTech": "Physics",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Siege Mastery x 10] [in this city] <hidden from users>","Instantly provides [40] [Siege Strength Modifier]",
@@ -137,7 +137,7 @@
 	},
 	{
 		"name": "Counterattack Mastery x 10",
-		"cost": 1600,
+		"cost": 750,
                 "requiredBuilding": "Barracks",
 		"requiredTech": "Bronze Working",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Counterattack Mastery x 10] [in this city] <hidden from users>","Instantly provides [10] [Defence Strength Modifier]",
@@ -168,7 +168,7 @@
 	},
 	{
 		"name": "Tactics Mastery x 10",
-		"cost": 3380,
+		"cost": 1600,
 		"requiredTech": "Chivalry",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Tactics Mastery x 10] [in this city] <hidden from users>","Instantly provides [20] [Mounted and Armored Strength Modifier]",
                         "+20% Strength for Mounted and Armored units","[+20]% Strength <for [Armored] units> <for [9999] turns> <hidden from users>","[+20]% Strength <for [Mounted] units> <for [9999] turns> <hidden from users>"]
@@ -182,7 +182,7 @@
 	},
 	{
 		"name": "Air Port x 10",
-		"cost": 10720,
+		"cost": 5000,
 		"requiredTech": "Flight",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Air Port x 10] [in this city] <hidden from users>","Instantly provides [10] [Aeroplane Defence and Healing Modifier]",
                         "+10 HP Healing and +60% Strength vs cities for Air units","[+60]% Strength <for [Air] units> <for [9999] turns> <hidden from users>","[+10] HP when healing <for [Air] units> <for [9999] turns> <hidden from users>"]
@@ -196,7 +196,7 @@
 	},
 	{
 		"name": "Missile Silo x 10",
-		"cost": 15100,
+		"cost": 7500,
 		"requiredTech": "Advanced Ballistics",
 		"uniques": ["Only available <if [Manhattan Project] is constructed>","Can be continually purchased","Unbuildable","Remove [Missile Silo x 10] [in this city] <hidden from users>","Instantly provides [10] [Missile Age Modifier]",
                         "+100% Strength and +50% Construct Speed (in this city) for Missile units","[+100]% Strength <for [Missile] units> <for [9999] turns> <hidden from users>","[+50]% Production when constructing [Missile] units [in this city] <for [9999] turns> <hidden from users>"]
@@ -211,7 +211,7 @@
 	},
 	{
 		"name": "Capitalism x 10",
-		"cost": 5310,
+		"cost": 2500,
 		"requiredBuilding": "Bank",
 		"requiredTech": "Economics",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Capitalism x 10] [in this city] <hidden from users>","Instantly provides [10] [Cost Reduce Modifier]",

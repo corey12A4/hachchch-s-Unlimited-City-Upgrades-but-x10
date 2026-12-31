@@ -73,7 +73,7 @@
 	},
 	{
 		"name": "Investment x 10",
-		"cost": 300,
+		"cost": 3000,
                 "requiredBuilding": "Factory",
 		"requiredTech": "Industrialization",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Investment x 10] [in this city] <hidden from users>","Instantly provides [10] [City Production Modifier]","Instantly consumes [100] [City Production Modifier] <after [10] turns>",
@@ -105,7 +105,7 @@
 	},
 	{
 		"name": "Trade Association x 10",
-		"cost": 120,
+		"cost": 1200,
                 "requiredBuilding": "Market",
 		"requiredTech": "Guilds",
 		"uniques": ["Can be continually purchased","Unbuildable <hidden from users>","Remove [Trade Association x 10] [in this city] <hidden from users>","Instantly provides [30] [City Gold Modifier] <before adopting [Economic Domination]>","Instantly provides [60] [City Gold Modifier] <after adopting [Economic Domination]>",
@@ -121,7 +121,7 @@
 	}
 	{
 		"name": "Siege Mastery x 10",
-		"cost": 160,
+		"cost": 1600,
                 "requiredBuilding": "Barracks",
 		"requiredTech": "Physics",
 		"uniques": ["Can be continually purchased","Unbuildable","Remove [Siege Mastery x 10] [in this city] <hidden from users>","Instantly provides [40] [Siege Strength Modifier]",
